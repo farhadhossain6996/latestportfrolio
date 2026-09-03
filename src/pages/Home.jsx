@@ -1,13 +1,14 @@
 import React from 'react'
 import ThemeToggle from '../components/ThemeToggle'
-import StarBackgrond from '../components/StarBackgrond'
+
+import StarBackground from '../components/StarBackground'
 
 const Home = () => {
   return (
     <div className='min-h-screen bg-background text-foreground overflow-x-hidden'>
 <ThemeToggle/>
 
-<StarBackgrond/>
+<StarBackground/>
 
 
     </div>
