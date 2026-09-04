@@ -64,6 +64,15 @@
     opacity: 0;
   }
 }
+@keyframes animated-border {
+  0% {
+    stroke-dashoffset: 400;
+  }
+  100% {
+    stroke-dashoffset: -550;
+  }
+}
+
 
 @layer base {
   :root {
@@ -150,10 +159,46 @@
 @apply absolute bg-linear-to-r from-white via-white/50 to-transparent rounded-full pointer-events-none;
   box-shadow: 0 0 10px 2px rgba(255, 255, 255, 0.4);
 }
+@utility animation-delay-100 {
+animation-delay:100ms;
+}
+@utility animation-delay-200 {
+animation-delay:200ms;
+}
+@utility animation-delay-300 {
+animation-delay:300ms;
+}
+@utility delay-400 {
+animation-delay:400ms;
+}
+@utility animation-delay-500 {
+animation-delay:500ms;
+}
+@utility animation-delay-600 {
+animation-delay:600ms;
+}
+@utility animation-delay-800 {
+animation-delay:800ms;
+};
+@utility animated-border {
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: color-mix(in srgb, #7C69CE 15%, transparent);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 0 20px color-mix(in srgb, #7C69CE 20%, transparent);
+  }
+}
+@utility animated-border-path {
+  .group:hover & {
+    animation: animated-border 1.5s linear infinite;
+  }
+}
+
 
 #root {
   max-width: 100%;
   margin: 0 auto;
   padding: 0;
-  text-align: center;
+  text-align: left;
 }

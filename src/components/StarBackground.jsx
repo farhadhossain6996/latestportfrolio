@@ -13,10 +13,21 @@ const StarBackground = () => {
       generateStars();
       generateMeteors();
       
+const handleResize = ()=>{
+  generateStars()
+};
+window.addEventListener('resize', handleResize)
+
+return () => window.removeEventListener("resize", handleResize)
+
     },[])
 
 
 const  generateStars =()=>{
+
+
+
+
     const numberOfStars = Math.floor(window.innerWidth*window.innerHeight/10000);
     const newStars =[]
     for(let i=0;i<numberOfStars;i++){
