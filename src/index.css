@@ -168,7 +168,7 @@ animation-delay:200ms;
 @utility animation-delay-300 {
 animation-delay:300ms;
 }
-@utility delay-400 {
+@utility animation-delay-400 {
 animation-delay:400ms;
 }
 @utility animation-delay-500 {
