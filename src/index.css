@@ -150,6 +150,19 @@
   hover:scale-105 active:scale-95;
 }
 
+@utility glow-text {
+  text-shadow: 0 0 30px
+    color-mix(in srgb, var(--color-primary) 50%, transparent);
+}
+
+
+
+@utility glow-border {
+  box-shadow: 0 0 20px
+    color-mix(in srgb, var(--color-primary) 20%, transparent),
+  inset 0 0 20px color-mix(in srgb, var(--color-primary) 5%, transparent);
+}
+
 @utility star {
   @apply absolute rounded-full bg-white;
   box-shadow: 0 0 10px 2px rgba(255, 255, 255, 0.4);

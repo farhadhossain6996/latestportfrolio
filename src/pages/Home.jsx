@@ -4,6 +4,8 @@ import ThemeToggle from '../components/ThemeToggle'
 import StarBackground from '../components/StarBackground'
 import Navbar from '../components/Navbar'
 import Hero from '../components/Sections/Hero'
+import About from '../components/Sections/About'
+import Skills from '../components/Sections/Skills'
 
 const Home = () => {
   return (
@@ -15,6 +17,8 @@ const Home = () => {
 
 <main>
   <Hero/>
+  <About/>
+  <Skills/>
 
 </main>
 
