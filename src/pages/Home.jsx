@@ -6,6 +6,7 @@ import Navbar from '../components/Navbar'
 import Hero from '../components/Sections/Hero'
 import About from '../components/Sections/About'
 import Skills from '../components/Sections/Skills'
+import Projects from '../components/Sections/Projects'
 
 const Home = () => {
   return (
@@ -19,6 +20,7 @@ const Home = () => {
   <Hero/>
   <About/>
   <Skills/>
+  <Projects/>
 
 </main>
 

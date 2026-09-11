@@ -1,0 +1,121 @@
+import { ArrowUpRight } from 'lucide-react';
+
+import { FaGithub } from 'react-icons/fa';
+import AnimatedBorderButton from '../HelperSection/AnimatedBorderButton';
+
+const projectsData = [
+  {
+    id: 1,
+    image: '/projects/P1.png',
+    title: 'Modern Travel & Tour Platform',
+    description: "A modern and responsive travel and tour platform designed to help users explore destinations, compare options, and plan their dream vacations seamlessly.",
+    tags: ["Next.js", "Tailwind CSS", "TypeScript", "AOS (Animate On Scroll)"],
+    link: '#',
+    github: '#'
+  },
+  {
+    id: 2,
+    image: '/projects/P2.png',
+    title: 'Modern Travel & Tour Platform',
+    description: "A modern and responsive travel and tour platform designed to help users explore destinations, compare options, and plan their dream vacations seamlessly.",
+    tags: ["Next.js", "Tailwind CSS", "TypeScript", "AOS (Animate On Scroll)"],
+    link: '#',
+    github: '#'
+  },
+  {
+    id: 3,
+    image: '/projects/P3.png',
+    title: 'Modern Travel & Tour Platform',
+    description: "A modern and responsive travel and tour platform designed to help users explore destinations, compare options, and plan their dream vacations seamlessly.",
+    tags: ["Next.js", "Tailwind CSS", "TypeScript", "AOS (Animate On Scroll)"],
+    link: '#',
+    github: '#'
+  },
+  {
+    id: 4,
+    image: '/projects/P4.png',
+    title: 'Modern Travel & Tour Platform',
+    description: "A modern and responsive travel and tour platform designed to help users explore destinations, compare options, and plan their dream vacations seamlessly.",
+    tags: ["Next.js", "Tailwind CSS", "TypeScript", "AOS (Animate On Scroll)"],
+    link: '#',
+    github: '#'
+  },
+];
+
+const Projects = () => {
+  return (
+   <section id='projects'> <div className="container mx-auto px-4 py-12">
+      <div className="text-center mb-16">
+        <span className="text-primary text-sm font-medium tracking-wider uppercase animate-fade-in">Featured Work</span>
+        <h3 className="text-4xl md:text-5xl font-bold mt-4 mb-6 animate-fade-in animation-delay-100 text-primary">
+          Projects that <span className="font-serif italic font-normal text-primary-foreground">make an impact.</span>
+        </h3>
+        <p className="text-gray-500 animate-fade-in animation-delay-200">
+          A selection of my recent work, from complex web applications to innovative tools that solve real-world problems.
+        </p>
+      </div>
+
+      {/* Project Grid */}
+      <div className="grid md:grid-cols-2 gap-8">
+        {projectsData.map((item, idx) => {
+          return (
+            <div 
+              key={item.id} 
+              className="group rounded-2xl overflow-hidden animate-fade-in md:row-span-1 bg-card border border-border"
+              style={{ animationDelay: `${(idx + 1) * 100}ms` }}
+            >
+              {/* Image Container */}
+              <div className="relative overflow-hidden aspect-video">
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-card via-card/50 to-transparent opacity-60">
+                  {/* Overlay Links */}
+                  <div className="absolute bg-black inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300  group-hover:text-primary-foreground">
+                    <a href={item.link} className="p-3 rounded-full bg-primary/20 hover:bg-primary/70 transition-all">
+                      <ArrowUpRight className='w-5 h-5 ' />
+                    </a>
+                    <a href={item.github} className="p-3 rounded-full bg-primary/20 hover:bg-primary/70 transition-all">
+                      <FaGithub className='w-5 h-5 ' />
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              {/* Project Content */}
+              <div className="p-6 space-y-4 ">
+                <div className="flex justify-between items-start ">
+                  <h3 className="text-xl font-semibold group-hover:text-primary transition-colors">{item.title}</h3>
+                  <ArrowUpRight className="w-5 h-5 group-hover:text-primary group-hover:translate-x-1 group-hover:-translate-y-1 transition-all " />
+                </div>
+                <p className="text-sm text-gray-500">{item.description}</p>
+                <div className="flex flex-wrap gap-2">
+                  {item.tags.map((tag, tagIdx) => (
+                    <span key={tagIdx} className="px-4 py-1.5 rounded-full bg-primary/10 text-xs font-medium border border-border/50 text-gray-500 hover:border-primary/50 hover:text-primary transition-all duration-300">
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
+{/* view all Projects */}
+<div className="text-center mt-12 animate-fade-in  animation-delay-500">
+  <AnimatedBorderButton>
+View All Projects
+<ArrowUpRight className='w-5 h-5'/>
+
+  </AnimatedBorderButton>
+</div>
+
+    </div>
+    </section>
+  );
+};
+
+export default Projects;

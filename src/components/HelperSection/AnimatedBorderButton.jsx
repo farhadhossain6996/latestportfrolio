@@ -1,7 +1,7 @@
 import { Download } from 'lucide-react'
 import React from 'react'
 
-const AnimatedBorderButton = () => {
+const AnimatedBorderButton = ({children}) => {
   return (
    <>
    <button 
@@ -25,7 +25,14 @@ const AnimatedBorderButton = () => {
   />
 </svg>
 
-<span className='relative z-10 flex  items-center justify-center gap-2'> <Download className='w-5 h-5'/> Download CV </span>
+<span className='relative z-10 flex  items-center justify-center gap-2'>
+
+{children}
+
+</span>
+
+
+
 
 
    </button>
