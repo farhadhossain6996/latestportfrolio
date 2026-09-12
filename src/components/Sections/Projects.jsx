@@ -44,8 +44,8 @@ const projectsData = [
 
 const Projects = () => {
   return (
-   <section id='projects'> <div className="container mx-auto px-4 py-12">
-      <div className="text-center mb-16">
+   <section id='projects'> <div className=" container mx-auto px-6  py-12">
+      <div className="md:text-center mb-16">
         <span className="text-primary text-sm font-medium tracking-wider uppercase animate-fade-in">Featured Work</span>
         <h3 className="text-4xl md:text-5xl font-bold mt-4 mb-6 animate-fade-in animation-delay-100 text-primary">
           Projects that <span className="font-serif italic font-normal text-primary-foreground">make an impact.</span>

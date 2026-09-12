@@ -1,6 +1,6 @@
 
 
-const Button = ({children ,className ,size}) => {
+const Button = ({children ,className ,size,...props}) => {
     const baseClasses="relative overflow-hidden rounded-full font-medim focus:outline-none focus-visible:ring-2 focus-visible:ring-primary bg-primary text-foreground hover:bg-primary/90 shadow-lg shadow-primary/25";
     
     const sizeClasses ={
@@ -12,8 +12,8 @@ const Button = ({children ,className ,size}) => {
 
     const classes=`${baseClasses} ${sizeClasses[size]} ${className}`;
   return (
-    <button className={classes} >
-        <span className='relative  flex items-center justify-center gap-2'>{children}</span>
+    <button className={classes}{...props} >
+        <span className='relative  flex items-center justify-center gap-2'>{children} </span>
 
 
     </button>

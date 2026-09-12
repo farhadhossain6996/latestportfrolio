@@ -89,13 +89,15 @@ const Skills = () => {
   return (
     <section id="skills" className=" py-20 overflow-hidden">
       <div className="container mx-auto px-4 mb-10 animate-fade-in animation-delay-300  ">
-        <h3 className=" text-3xl font-bold tracking-wider">
+       <div className="md:text-center">
+         <h3 className=" text-3xl font-bold tracking-wider">
        
-          My <span className="text-primary italic">Skills</span>{" "}
+          My <span className="text-primary  italic">Skills</span>{" "}
         </h3>
         <p className="text-gray-500 text-sm mt-4 mb-15">
           Technologies and tools I use to bring ideas to life
         </p>
+       </div>
 
        
         <div className="relative overflow-hidden">

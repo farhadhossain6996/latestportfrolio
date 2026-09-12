@@ -226,6 +226,9 @@ animation-delay:800ms;
               0 0 80px color-mix(in srgb, var(--color-primary) 25%, transparent);
 }
 
+@utility  animate-spin-slow {
+  animation: spin 8s linear infinite;
+}
 
 #root {
   max-width: 100%;
@@ -233,3 +236,6 @@ animation-delay:800ms;
   padding: 0;
   text-align: left;
 }
+
+
+
