@@ -39,7 +39,7 @@ const About = () => {
         <div><span className=' text-primary-foreground text-sm font-medium tracking-wider uppercase '>About Me </span></div>
 
    <h2 className='text-4xl md:text-5xl leading-tight animate-fade-in animation-delay-100 text-primary'>Building the Future,
- <span className='font-serif italic font-normal text-white'> one componet at a time.</span>
+ <span className='font-serif italic font-normal text-foreground'> one componet at a time.</span>
 </h2>
 
 <div className="space-y-4 text-gray-500 animate-fade-in animation-delay-200 ">
@@ -73,9 +73,9 @@ I  specialize in React, Next.js, and TypeScript,JavaScript ,building everything 
 
 {highlights.map((item,idx)=>{
     return(
-       <div key={idx} className="bg-primary/10 p-5  rounded-2xl animate-fade-in"
+       <div key={idx} className="bg-primary/5 p-5  rounded-2xl animate-fade-in"
        style={{animationDelay:`${idx + 1} * 100  ms`}}>
-         <div className='w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 hover:bg-primary/25' >
+         <div className='w-12 h-12 rounded-xl bg-primary/15 flex items-center justify-center mb-4 hover:bg-primary/30' >
             <item.icon className='w-6 h-6 text-primary'/>
         </div>
         <h3 className='text-lg font-semibold mb-2 '>{item.title}</h3>

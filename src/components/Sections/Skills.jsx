@@ -111,7 +111,7 @@ const Skills = () => {
               {skillsData.map((skill, index) => (
                 <div
                   key={`skill-1-${index}`}
-                  className="shrink-0 group relative px-6 py-4 rounded-2xl flex items-center gap-4 bg-primary/5  hover:glow-border hover:bg-primary/10 transition-all duration-300 shadow-lg cursor-pointer min-w-45"
+                  className="shrink-0 group relative px-6 py-4 rounded-2xl flex items-center gap-4 bg-primary/5  hover:glow-border hover:bg-primary/20 transition-all duration-300 shadow-lg cursor-pointer min-w-45"
                 >
                   <div className="p-3 rounded-xl ">
                     {skill.icon}

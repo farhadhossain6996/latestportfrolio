@@ -1,13 +1,12 @@
-import React from "react";
-import Button from "../HelperSection/Button";
 import { ArrowRight, ChevronDown, Download } from "lucide-react";
 import { FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa";
 import AnimatedBorderButton from "../HelperSection/AnimatedBorderButton";
+import Button from "../HelperSection/Button";
 
 const Hero = () => {
   return (
-    <section id="hero" className="relative min-h-screen overflow-hidden px-4 flex flex-col justify-center">
-      <div className="container mx-auto px-6  py-10 relative z-10">
+    <section id="hero" className="relative min-h-screen overflow-hidden  flex flex-col justify-center">
+      <div className="container mx-auto px-6  py-30 relative z-10">
         <div className="grid lg:grid-cols-2 gap-20 items-center mb-32">
           
           {/* Left Column - Text Content */}
@@ -15,25 +14,27 @@ const Hero = () => {
             <div className="animate-fade-in">
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm font-medium text-primary bg-primary/10">
                 <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
-                Software Engineer, React Specialist
+                Expert Developer & Graphic Designer
               </span>
             </div>
 
             {/* HeadLine */}
-            <div className="space-y-4">
+            <div className="space-y-4 ">
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight animate-fade-in animation-delay-100">
-                crafting
-                <span className="text-primary text-glow"> Digital </span>
+                   Hi,I'm
+                <span className="text-primary text-glow font-serif italic font-normal"> Farhad  Hossain  </span>
                 <br />
-                experiences with
-                <br />
-                <span className="font-serif italic font-normal text-white">
-                  precision
+                <span className="font-serif italic font-normal">
+              
                 </span>
               </h1>
 
+
+
+                 
+
               <p className="text-lg max-w-lg animate-fade-in animation-delay-200">
-                Hi, I'm Farhad Hossain - a Front-End Developer specializing in
+                 A Front-End Developer specializing in
                 React, Next.js and JavaScript. I build scalable, performant web
                 applications that users love.
               </p>
@@ -49,18 +50,22 @@ const Hero = () => {
                 Download CV 
               </AnimatedBorderButton>
 
-              {/* Social Links */}
+             
+            </div>
+
+ {/* Social Links */}
               <div className="flex items-center gap-4 animate-fade-in animation-delay-400">
                 <span className="text-sm text-gray-500">Follow Me:</span>
                 <div className="flex items-center gap-3">
                   {[
-                    { icon: <FaGithub className="w-5 h-5" />, href: "#" },
+                    { icon: <FaGithub className="w-5 h-5 "  />, href: "https://github.com/farhadhossain6996"   },
                     { icon: <FaLinkedin className="w-5 h-5" />, href: "#" },
                     { icon: <FaTwitter className="w-5 h-5" />, href: "#" },
                   ].map((social, idx) => (
                     <a
                       key={idx}
                       href={social.href}
+                      target="_blank" rel="noopener noreferrer"
                       className="p-2 rounded-full glass hover:text-primary hover:bg-primary/10 transition-all duration-300"
                     >
                       {social.icon}
@@ -68,7 +73,9 @@ const Hero = () => {
                   ))}
                 </div>
               </div>
-            </div>
+
+
+
           </div>
 
           {/* Right Column - Profile Image with Dual Animated Border */}
@@ -122,3 +129,11 @@ const Hero = () => {
 };
 
 export default Hero;
+
+
+
+
+// Crafting
+// Digital
+// Experiences with
+//  Code and Creative Design

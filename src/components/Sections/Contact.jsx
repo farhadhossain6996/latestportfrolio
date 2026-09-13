@@ -51,7 +51,7 @@ const handleSubmit= async (e)=>{
 
 <div className="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
 
-<div className="bg-primary/10 p-8 rounded-3xl border border-primary/30 animate-fade-in">
+<div className="bg-primary/5 p-8 rounded-3xl border border-primary/30 animate-fade-in">
   <form className='space-y-6'>
     <div className="">
       <label htmlFor='name' className='block text-sm font-medium mb-2'>Name</label>
@@ -95,7 +95,7 @@ const handleSubmit= async (e)=>{
 
 
 <div className='animate-fade-in' >
-<div className="bg-primary/10 rounded-3xl p-8">
+<div className="bg-primary/5 rounded-3xl p-8">
     <h3 className='text-xl font-semibold mb-6'>Contact Information</h3>
     <div className="space-y-4">
       {contactInfo.map((item, i) => {

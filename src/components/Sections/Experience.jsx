@@ -2,35 +2,35 @@ import React from 'react'
 
 const experience=[
 {
-    period:"2022-Present",
-    role:"Senior Frontend Engineer",
-    company:"Tech Innovators Inc",
-    description:"Leading frontend architecture for a suite of fintech products.",
+    period:"2026-June 2026",
+    role:"Junior Developer (Intern)",
+    company:"Creative it ",
+    description:"Learning modern frontend development with React and TypeScript, collaborating on UI components, and building practical hands-on web projects.",
+    technologies:["React","TypeScript","Next.js","AI"],
+    current:true
+},
+{
+    period:"2025- Feb-2026",
+    role:"Web Design and Development for Freelancing, Level- 3 (360 hours)",
+    company:"NATIONAL SKILLS DEVELOPMENT AUTHORITY (NSDA)",
+    description:"Learning modern frontend development with React, mastering component-based architecture, and building hands-on real-world web projects.",
+    technologies:["React","JavaScript","Next.js","Tailwind css"],
+    current:true
+},
+{
+    period:"2024-2025",
+    role:"Fronted Development with react",
+    company:"Creative it ",
+    description:"Building hands-on experience in frontend development by learning React and creating interactive web projects from scratch",
     technologies:["React","TypeScript","Next.js","GraphQL"],
     current:true
 },
 {
-    period:"202-Present",
-    role:"Senior Frontend Engineer",
-    company:"Tech Innovators Inc",
-    description:"Leading frontend architecture for a suite of fintech products.",
-    technologies:["React","TypeScript","Next.js","GraphQL"],
-    current:true
-},
-{
-    period:"202-Present",
-    role:"Senior Frontend Engineer",
-    company:"Tech Innovators Inc",
-    description:"Leading frontend architecture for a suite of fintech products.",
-    technologies:["React","TypeScript","Next.js","GraphQL"],
-    current:true
-},
-{
-    period:"202-Present",
-    role:"Senior Frontend Engineer",
-    company:"Tech Innovators Inc",
-    description:"Leading frontend architecture for a suite of fintech products.",
-    technologies:["React","TypeScript","Next.js","GraphQL"],
+    period:"2023-December-2023",
+    role:"National Skill Certificate-II in Graphic Design , NTVQF Level-II",
+    company:"",
+    description:"logo Design,Card Design, Book Design ",
+    technologies:["Adobe Illustrator","Adobe Photoshop","Microsoft Word","Microsoft Excel"],
     current:true
 }
 
@@ -72,7 +72,7 @@ const Experience = () => {
 {/* Content */}
 
 <div className={`pl-8 md:pl-0 ${idx % 2 ===0 ? "md:pr-16 md:text-right ":"md:col-start-2 md:pl-16"}`}>
-    <div className={`bg-primary/10 p-6 rounded-2xl border border-primary/30 hover:border-primary/50 transition-all duration-500 `}>
+    <div className={`bg-primary/5 p-6 rounded-2xl border border-primary/30 hover:border-primary/50 transition-all duration-500 `}>
         <span className='text-sm text-primary font-medium'>{exp.period}</span>
 
         <h3 className='text-xl font-semibold  mt-2 '>{exp.role}</h3>

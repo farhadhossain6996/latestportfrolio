@@ -9,18 +9,18 @@ const projectsData = [
     image: '/projects/P1.png',
     title: 'Modern Travel & Tour Platform',
     description: "A modern and responsive travel and tour platform designed to help users explore destinations, compare options, and plan their dream vacations seamlessly.",
-    tags: ["Next.js", "Tailwind CSS", "TypeScript", "AOS (Animate On Scroll)"],
-    link: '#',
-    github: '#'
+    tags: [ "Next.js", "Tailwind CSS", "TypeScript", "AOS (Animate On Scroll)"  ],
+    link: 'https://travel-rho-liart.vercel.app/',
+    github: 'https://github.com/farhadhossain6996/travel'
   },
   {
     id: 2,
     image: '/projects/P2.png',
-    title: 'Modern Travel & Tour Platform',
-    description: "A modern and responsive travel and tour platform designed to help users explore destinations, compare options, and plan their dream vacations seamlessly.",
-    tags: ["Next.js", "Tailwind CSS", "TypeScript", "AOS (Animate On Scroll)"],
-    link: '#',
-    github: '#'
+    title: 'Modern Personal Portfolio Website',
+    description: "An interactive and visually stunning personal portfolio showcasing modern web development projects and creative design skills.",
+    tags: ["React", "Tailwind CSS", "JavaScript", "Framer Motion"],
+    link: 'https://reeniweb2pojecfinal.vercel.app//',
+    github: 'https://github.com/farhadhossain6996/reeniweb2pojecfinal'
   },
   {
     id: 3,
@@ -74,10 +74,10 @@ const Projects = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-card via-card/50 to-transparent opacity-60">
                   {/* Overlay Links */}
                   <div className="absolute bg-black inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300  group-hover:text-primary-foreground">
-                    <a href={item.link} className="p-3 rounded-full bg-primary/20 hover:bg-primary/70 transition-all">
+                    <a href={item.link} target='_blank' rel="noopener noreferrer" className="p-3 rounded-full bg-primary/20 hover:bg-primary/70 transition-all">
                       <ArrowUpRight className='w-5 h-5 ' />
                     </a>
-                    <a href={item.github} className="p-3 rounded-full bg-primary/20 hover:bg-primary/70 transition-all">
+                    <a href={item.github} target='_blank' rel="noopener noreferrer" className="p-3 rounded-full bg-primary/20 hover:bg-primary/70 transition-all">
                       <FaGithub className='w-5 h-5 ' />
                     </a>
                   </div>
@@ -106,11 +106,13 @@ const Projects = () => {
 
 {/* view all Projects */}
 <div className="text-center mt-12 animate-fade-in  animation-delay-500">
-  <AnimatedBorderButton>
+ <a href="https://github.com/farhadhossain6996" target='_blank' rel="noopener noreferrer">
+   <AnimatedBorderButton>
 View All Projects
 <ArrowUpRight className='w-5 h-5'/>
 
   </AnimatedBorderButton>
+ </a>
 </div>
 
     </div>
