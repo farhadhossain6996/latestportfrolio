@@ -28,8 +28,8 @@ const projectsData = [
     title: 'Modern Travel & Tour Platform',
     description: "A modern and responsive travel and tour platform designed to help users explore destinations, compare options, and plan their dream vacations seamlessly.",
     tags: ["Next.js", "Tailwind CSS", "TypeScript", "AOS (Animate On Scroll)"],
-    link: '#',
-    github: '#'
+    link: 'https://todomern-pi.vercel.app/',
+    github: 'https://github.com/farhadhossain6996/todomern'
   },
   {
     id: 4,
@@ -37,8 +37,8 @@ const projectsData = [
     title: 'Modern Travel & Tour Platform',
     description: "A modern and responsive travel and tour platform designed to help users explore destinations, compare options, and plan their dream vacations seamlessly.",
     tags: ["Next.js", "Tailwind CSS", "TypeScript", "AOS (Animate On Scroll)"],
-    link: '#',
-    github: '#'
+    link: 'https://e-arena-bd.vercel.app/',
+    github: 'https://github.com/farhadhossain6996/e-arena-bd'
   },
 ];
 
