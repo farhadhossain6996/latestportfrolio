@@ -25,18 +25,18 @@ const projectsData = [
   {
     id: 3,
     image: '/projects/P3.png',
-    title: 'Modern Travel & Tour Platform',
-    description: "A modern and responsive travel and tour platform designed to help users explore destinations, compare options, and plan their dream vacations seamlessly.",
-    tags: ["Next.js", "Tailwind CSS", "TypeScript", "AOS (Animate On Scroll)"],
+    title: 'Full-Stack MERN Todo & Task Manager',
+    description: "A secure full-stack task management application built with the MERN stack (MongoDB, Express.js, React, Node.js). Includes user registration and login authentication using bcrypt, along with complete CRUD functionality to create, update, and delete daily tasks.",
+    tags: ["React", "Tailwind CSS", "JavaScript", "React-Toastify","MongoDB","Node.js"],
     link: 'https://todomern-pi.vercel.app/',
     github: 'https://github.com/farhadhossain6996/todomern'
   },
   {
     id: 4,
     image: '/projects/P4.png',
-    title: 'Modern Travel & Tour Platform',
-    description: "A modern and responsive travel and tour platform designed to help users explore destinations, compare options, and plan their dream vacations seamlessly.",
-    tags: ["Next.js", "Tailwind CSS", "TypeScript", "AOS (Animate On Scroll)"],
+    title: 'E-Arena BD — Esports & Gaming Platform',
+    description: "Modern frontend web application built for showcasing events, schedules, and participant information with clean layout hierarchy and responsive design.",
+    tags: ["Next.js", "Tailwind CSS", "JavaScript", "AOS (Animate On Scroll)"],
     link: 'https://e-arena-bd.vercel.app/',
     github: 'https://github.com/farhadhossain6996/e-arena-bd'
   },
