@@ -69,18 +69,27 @@ const Projects = () => {
                 <img
                   src={item.image}
                   alt={item.title}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  className="w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-card via-card/50 to-transparent opacity-60">
-                  {/* Overlay Links */}
-                  <div className="absolute bg-black inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300  group-hover:text-primary-foreground">
-                    <a href={item.link} target='_blank' rel="noopener noreferrer" className="p-3 rounded-full bg-primary/20 hover:bg-primary/70 transition-all">
-                      <ArrowUpRight className='w-5 h-5 ' />
-                    </a>
-                    <a href={item.github} target='_blank' rel="noopener noreferrer" className="p-3 rounded-full bg-primary/20 hover:bg-primary/70 transition-all">
-                      <FaGithub className='w-5 h-5 ' />
-                    </a>
-                  </div>
+                <div className="absolute inset-0 bg-gradient-to-t from-card via-card/50 to-transparent opacity-60 pointer-events-none" />
+
+                <div className="absolute inset-0 flex items-center justify-center gap-4 bg-black/50 opacity-100 md:opacity-0 md:group-hover:opacity-100 md:group-focus-within:opacity-100 transition-opacity duration-300 text-primary-foreground">
+                  <a
+                    href={item.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="p-3 rounded-full bg-primary/30 hover:bg-primary/70 transition-all"
+                  >
+                    <ArrowUpRight className="w-5 h-5" />
+                  </a>
+                  <a
+                    href={item.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="p-3 rounded-full bg-primary/30 hover:bg-primary/70 transition-all"
+                  >
+                    <FaGithub className="w-5 h-5" />
+                  </a>
                 </div>
               </div>
 

@@ -38,8 +38,8 @@ const handleSubmit= async (e)=>{
 }
 
   return (
-   <section id='contact' className='py-32 relative overflow-hidden'>
-<div className="container mx-auto px-6  relative z-10 ">
+   <section id='contact' className='py-16 md:py-32 relative overflow-x-clip'>
+<div className="container mx-auto px-4 sm:px-6  relative z-10 ">
 
 {/* Section Header */}
 
@@ -49,7 +49,7 @@ const handleSubmit= async (e)=>{
 <p className='text-gray-500 animate-fade-in animation-delay-200'>Have a roject in mind to hear about it.Send me a message and let's discuss how we can work together</p>
 </div>
 
-<div className="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
+<div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 max-w-5xl mx-auto">
 
 <div className="bg-primary/5 p-8 rounded-3xl border border-primary/30 animate-fade-in">
   <form className='space-y-6'>
@@ -84,7 +84,7 @@ const handleSubmit= async (e)=>{
       className=' w-full px-4 py-3 bg-primary/20 rounded-xl border border-border focus:outline-none focus:ring-1 focus:ring-primary transition-all duration-200  resize-none' />
     </div>
 
-<Button className="w-full cursor-pointer " tpe="submit" size="lg" >
+<Button className="w-full cursor-pointer " type="submit" size="lg" >
 
   Send Message
   <Send/>
